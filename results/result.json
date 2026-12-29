@@ -1,0 +1,17 @@
+{
+ "name": "semib_corrmatch",
+ "group": "SEMISL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the supervised-only reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.2967,
+ "chance": 0.3147,
+ "first10_loss": 0.92899,
+ "last10_loss": 0.12923,
+ "gpu_h": 0.027,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 16:09",
+ "notes": "CorrMatch (Sun et al. 2024) reduced: mean teacher (0.99); the teacher's probabilities are refined by correlation propagation (feature affinity softmax(f f^T / 0.1) at 1/8 resolution) and the refined map is used for pseudo labels (>= 0.95) on the strong view; no threshold adaptation; 502 labelled / 4525 unlabelled frames; 4000 steps; seed 777"
+}
